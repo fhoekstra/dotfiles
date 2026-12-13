@@ -1,6 +1,0 @@
--- Renders human-readable explanations for cronjobs inline
--- TODO: add cronstrue binary to use this
--- return {
---     'fabridamicelli/cronex.nvim',
---     opts = {},
--- }
